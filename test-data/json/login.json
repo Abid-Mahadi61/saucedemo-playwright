@@ -1,0 +1,167 @@
+[
+  {
+    "testId": "LOGIN_001",
+    "run": "Y",
+    "tag": "@smoke @regression",
+    "description": "Valid login with standard_user",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "success",
+    "expectedMessage": "Products"
+  },
+  {
+    "testId": "LOGIN_002",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Locked out user cannot log in",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Sorry, this user has been locked out."
+  },
+  {
+    "testId": "LOGIN_003",
+    "run": "Y",
+    "tag": "@smoke @negative",
+    "description": "Wrong password",
+    "username": "standard_user",
+    "password": "wrong_password",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_004",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Username left empty",
+    "username": "",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username is required"
+  },
+  {
+    "testId": "LOGIN_005",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Password left empty",
+    "username": "standard_user",
+    "password": "",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Password is required"
+  },
+  {
+    "testId": "LOGIN_006",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Both fields empty",
+    "username": "",
+    "password": "",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username is required"
+  },
+  {
+    "testId": "LOGIN_007",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Unknown username",
+    "username": "not_a_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_008",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Username with leading and trailing spaces",
+    "username": " standard_user ",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_009",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Username is case sensitive",
+    "username": "STANDARD_USER",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_010",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Password with a trailing space",
+    "username": "standard_user",
+    "password": "secret_sauce ",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_011",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "SQL injection style input is rejected",
+    "username": "' OR '1'='1",
+    "password": "' OR '1'='1",
+    "action": "login",
+    "expectedResult": "error",
+    "expectedMessage": "Epic sadface: Username and password do not match any user in this service"
+  },
+  {
+    "testId": "LOGIN_012",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "problem_user can log in",
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "success",
+    "expectedMessage": "Products"
+  },
+  {
+    "testId": "LOGIN_013",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "performance_glitch_user can log in (slow)",
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "success",
+    "expectedMessage": "Products"
+  },
+  {
+    "testId": "LOGIN_014",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "error_user can log in",
+    "username": "error_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "success",
+    "expectedMessage": "Products"
+  },
+  {
+    "testId": "LOGIN_015",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "visual_user can log in",
+    "username": "visual_user",
+    "password": "secret_sauce",
+    "action": "login",
+    "expectedResult": "success",
+    "expectedMessage": "Products"
+  }
+]

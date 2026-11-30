@@ -1,0 +1,72 @@
+[
+  {
+    "testId": "E2E_001",
+    "run": "Y",
+    "tag": "@smoke @regression",
+    "description": "Single cheap item, standard_user",
+    "username": "standard_user",
+    "products": "Sauce Labs Onesie",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "finish",
+    "expectedResult": "success",
+    "expectedMessage": "Thank you for your order!"
+  },
+  {
+    "testId": "E2E_002",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Three items, standard_user",
+    "username": "standard_user",
+    "products": "Sauce Labs Backpack; Sauce Labs Bike Light; Sauce Labs Bolt T-Shirt",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "finish",
+    "expectedResult": "success",
+    "expectedMessage": "Thank you for your order!"
+  },
+  {
+    "testId": "E2E_003",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Every product in one order",
+    "username": "standard_user",
+    "products": "Sauce Labs Backpack; Sauce Labs Bike Light; Sauce Labs Bolt T-Shirt; Sauce Labs Fleece Jacket; Sauce Labs Onesie; Test.allTheThings() T-Shirt (Red)",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "finish",
+    "expectedResult": "success",
+    "expectedMessage": "Thank you for your order!"
+  },
+  {
+    "testId": "E2E_004",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Cancel on the overview page keeps the cart",
+    "username": "standard_user",
+    "products": "Sauce Labs Fleece Jacket",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "cancel",
+    "expectedResult": "cancelled",
+    "expectedMessage": "Products"
+  },
+  {
+    "testId": "E2E_005",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Slow user can still complete an order",
+    "username": "performance_glitch_user",
+    "products": "Sauce Labs Backpack",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "finish",
+    "expectedResult": "success",
+    "expectedMessage": "Thank you for your order!"
+  }
+]
