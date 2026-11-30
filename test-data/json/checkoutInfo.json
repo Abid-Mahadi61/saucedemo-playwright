@@ -1,0 +1,110 @@
+[
+  {
+    "testId": "CHK_001",
+    "run": "Y",
+    "tag": "@smoke @regression",
+    "description": "Valid customer information",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "continue",
+    "expectedResult": "success",
+    "expectedMessage": "Checkout: Overview"
+  },
+  {
+    "testId": "CHK_002",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "First name left empty",
+    "firstName": "",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "continue",
+    "expectedResult": "error",
+    "expectedMessage": "Error: First Name is required"
+  },
+  {
+    "testId": "CHK_003",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Last name left empty",
+    "firstName": "Abid",
+    "lastName": "",
+    "postalCode": "1207",
+    "action": "continue",
+    "expectedResult": "error",
+    "expectedMessage": "Error: Last Name is required"
+  },
+  {
+    "testId": "CHK_004",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "Postal code left empty",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "",
+    "action": "continue",
+    "expectedResult": "error",
+    "expectedMessage": "Error: Postal Code is required"
+  },
+  {
+    "testId": "CHK_005",
+    "run": "Y",
+    "tag": "@regression @negative",
+    "description": "All fields empty shows first name error first",
+    "firstName": "",
+    "lastName": "",
+    "postalCode": "",
+    "action": "continue",
+    "expectedResult": "error",
+    "expectedMessage": "Error: First Name is required"
+  },
+  {
+    "testId": "CHK_006",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "100 character names are accepted",
+    "firstName": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "lastName": "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+    "postalCode": "1207",
+    "action": "continue",
+    "expectedResult": "success",
+    "expectedMessage": "Checkout: Overview"
+  },
+  {
+    "testId": "CHK_007",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Apostrophes and hyphens in names",
+    "firstName": "O'Brien",
+    "lastName": "Smith-Jones",
+    "postalCode": "SW1A 1AA",
+    "action": "continue",
+    "expectedResult": "success",
+    "expectedMessage": "Checkout: Overview"
+  },
+  {
+    "testId": "CHK_008",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Bengali (Unicode) characters",
+    "firstName": "মোহাইমেন",
+    "lastName": "মাহাদী",
+    "postalCode": "১২০৭",
+    "action": "continue",
+    "expectedResult": "success",
+    "expectedMessage": "Checkout: Overview"
+  },
+  {
+    "testId": "CHK_009",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Cancel goes back to the cart",
+    "firstName": "Abid",
+    "lastName": "Mahadi",
+    "postalCode": "1207",
+    "action": "cancel",
+    "expectedResult": "cancelled",
+    "expectedMessage": "Your Cart"
+  }
+]

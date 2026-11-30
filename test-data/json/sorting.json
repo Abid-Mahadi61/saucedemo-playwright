@@ -1,0 +1,50 @@
+[
+  {
+    "testId": "SORT_001",
+    "run": "Y",
+    "tag": "@smoke @regression",
+    "description": "Name A to Z",
+    "sortOption": "Name (A to Z)",
+    "sortBy": "name",
+    "direction": "asc",
+    "action": "sort",
+    "expectedResult": "sorted",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "SORT_002",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Name Z to A",
+    "sortOption": "Name (Z to A)",
+    "sortBy": "name",
+    "direction": "desc",
+    "action": "sort",
+    "expectedResult": "sorted",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "SORT_003",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Price low to high",
+    "sortOption": "Price (low to high)",
+    "sortBy": "price",
+    "direction": "asc",
+    "action": "sort",
+    "expectedResult": "sorted",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "SORT_004",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Price high to low",
+    "sortOption": "Price (high to low)",
+    "sortBy": "price",
+    "direction": "desc",
+    "action": "sort",
+    "expectedResult": "sorted",
+    "expectedMessage": ""
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "testId": "PROD_001",
+    "run": "Y",
+    "tag": "@smoke @regression",
+    "description": "Sauce Labs Backpack is listed at $29.99",
+    "productName": "Sauce Labs Backpack",
+    "price": "29.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "PROD_002",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Sauce Labs Bike Light is listed at $9.99",
+    "productName": "Sauce Labs Bike Light",
+    "price": "9.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "PROD_003",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Sauce Labs Bolt T-Shirt is listed at $15.99",
+    "productName": "Sauce Labs Bolt T-Shirt",
+    "price": "15.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "PROD_004",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Sauce Labs Fleece Jacket is listed at $49.99",
+    "productName": "Sauce Labs Fleece Jacket",
+    "price": "49.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "PROD_005",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Sauce Labs Onesie is listed at $7.99",
+    "productName": "Sauce Labs Onesie",
+    "price": "7.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  },
+  {
+    "testId": "PROD_006",
+    "run": "Y",
+    "tag": "@regression",
+    "description": "Test.allTheThings() T-Shirt (Red) is listed at $15.99",
+    "productName": "Test.allTheThings() T-Shirt (Red)",
+    "price": "15.99",
+    "action": "verify",
+    "expectedResult": "listed",
+    "expectedMessage": ""
+  }
+]
