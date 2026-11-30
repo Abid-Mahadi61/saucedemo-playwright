@@ -1,0 +1,23 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright framework for SauceDemo: page objects, fixtures and Excel/JSON data-driven tests.",
+  "author": "Mohaimen Abid Mahadi",
+  "license": "MIT",
+  "scripts": {
+    "pretest": "npm run data:sync",
+    "test": "playwright test",
+    "test:smoke": "npm run data:sync && playwright test --grep @smoke",
+    "test:regression": "npm run data:sync && playwright test --grep @regression",
+    "test:chromium": "npm run data:sync && playwright test --project=chromium",
+    "test:headed": "npm run data:sync && playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "data:sync": "node scripts/excel-to-json.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "exceljs": "^4.4.0"
+  }
+}
